@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 180" role="img" aria-labelledby="t d">
+<title id="t">ADRBook decision flow</title><desc id="d">A decision moves from proposal to an accepted record.</desc>
+<defs><linearGradient id="g" x1="0" x2="1"><stop stop-color="#2563eb"/><stop offset="1" stop-color="#14b8a6"/></linearGradient></defs>
+<rect width="900" height="180" rx="22" fill="#101827"/>
+<g fill="none" stroke="url(#g)" stroke-width="4" stroke-linecap="round"><path d="M170 90H330M570 90H730" stroke-dasharray="10 12"><animate attributeName="stroke-dashoffset" values="0;-44" dur="3s" repeatCount="indefinite"/></path><path d="M450 44V136" opacity=".22"/></g>
+<g><rect x="50" y="52" width="180" height="76" rx="16" fill="#1e3a8a"/><rect x="360" y="52" width="180" height="76" rx="16" fill="#134e4a"/><rect x="670" y="52" width="180" height="76" rx="16" fill="#164e63"/></g>
+<g fill="#e5eefc" font-family="system-ui,sans-serif" text-anchor="middle"><text x="140" y="96" font-size="21" font-weight="700">Propose</text><text x="450" y="96" font-size="21" font-weight="700">Record</text><text x="760" y="96" font-size="21" font-weight="700">Review</text><text x="450" y="158" font-size="12" opacity=".65">Markdown · Git · searchable history</text></g>
+<circle cx="140" cy="90" r="5" fill="#93c5fd"><animate attributeName="r" values="4;7;4" dur="2s" repeatCount="indefinite"/></circle>
+</svg>
